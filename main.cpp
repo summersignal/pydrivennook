@@ -30,16 +30,33 @@ void pick_max() {
     (void)m;
 }
 
+void double_value() {
+    int x = 21;
+    int doubled = x * 2;
+    (void)doubled;
+}
+
+void swap_values() {
+    int a = 5, b = 11;
+    int tmp = a;
+    a = b;
+    b = tmp;
+    (void)a;
+    (void)b;
+}
+
 extern "C" int golden_compass();
-extern "C" void subtle_ripple();
-extern "C" void quiet_meadow();
+extern "C" void verdant_thorn();
+extern "C" void placid_marble();
 
 int main() {
     count_spaces();
     is_even();
     mod_cycle();
     pick_max();
-    subtle_ripple();
-    quiet_meadow();
+    double_value();
+    swap_values();
+    verdant_thorn();
+    placid_marble();
     return golden_compass();
 }
