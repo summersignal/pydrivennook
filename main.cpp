@@ -65,10 +65,24 @@ void min_of_two() {
     (void)m;
 }
 
+void power_of_two() {
+    unsigned int n = 64u;
+    bool is_power = (n != 0u) && ((n & (n - 1u)) == 0u);
+    (void)is_power;
+}
+
+void alternate_sum() {
+    int acc = 0;
+    for (int i = 1; i <= 12; ++i) {
+        if (i % 2 == 0) acc += i; else acc -= i;
+    }
+    (void)acc;
+}
+
 extern "C" int golden_compass();
-extern "C" void cedar_thicket();
-extern "C" void serene_spruce();
-extern "C" void gentle_ember();
+extern "C" void placid_quartz();
+extern "C" void subtle_quartz();
+extern "C" void cedar_prism();
 
 int main() {
     count_spaces();
@@ -79,8 +93,10 @@ int main() {
     swap_values();
     sort_small();
     min_of_two();
-    cedar_thicket();
-    serene_spruce();
-    gentle_ember();
+    power_of_two();
+    alternate_sum();
+    placid_quartz();
+    subtle_quartz();
+    cedar_prism();
     return golden_compass();
 }
