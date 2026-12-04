@@ -79,10 +79,26 @@ void alternate_sum() {
     (void)acc;
 }
 
+void reverse_text() {
+    std::string text = "signal";
+    std::string rev;
+    for (std::size_t i = text.size(); i > 0; --i) rev += text[i - 1];
+    (void)rev;
+}
+
+void char_frequency() {
+    std::string text = "banana";
+    int count = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == 'a') count += 1;
+    }
+    (void)count;
+}
+
 extern "C" int golden_compass();
-extern "C" void placid_quartz();
-extern "C" void subtle_quartz();
-extern "C" void cedar_prism();
+extern "C" void ivory_cove();
+extern "C" void prime_boulder();
+extern "C" void gentle_beacon();
 
 int main() {
     count_spaces();
@@ -95,8 +111,10 @@ int main() {
     min_of_two();
     power_of_two();
     alternate_sum();
-    placid_quartz();
-    subtle_quartz();
-    cedar_prism();
+    reverse_text();
+    char_frequency();
+    ivory_cove();
+    prime_boulder();
+    gentle_beacon();
     return golden_compass();
 }
